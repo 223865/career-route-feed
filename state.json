@@ -1,200 +1,200 @@
 {
   "nz_visas": {
     "hash": "3ebfddbd76d7c2852d2e378a8875f577f131e808f2a0bfee6c22c68976225bce",
-    "checkedAt": "2026-11-28T20:44:26Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "nz_aeWV": {
     "hash": "dcbdb62435a96827dc36dbc4854cb69e64175b4d115fc62bd56b547001165d35",
-    "checkedAt": "2026-11-28T20:44:26Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "nz_smctech": {
     "hash": "734f80dfbd4000cbc4aff257f8f0832e57d0c208fa726f8e19ea44b08cf1f440",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "nzqa": {
     "hash": "03eab79d7fe3747c7dc86ffd84b069697ea41324bc1770fb8a89a3e77cc24272",
-    "checkedAt": "2026-11-28T20:44:26Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "au_visas": {
     "hash": "bbd3584ad78e614e8a7203f9b9a9b3b3033e34c2d4802405920780d31b5f1fd3",
-    "checkedAt": "2026-11-28T20:44:26Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "au_fees": {
     "hash": "3bb88d30d4d263d97d7c3ca9e2fe1cbc34b89f4dabda9e625134f04cfd6dd7a5",
-    "checkedAt": "2026-11-28T20:44:26Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_ac9fccbc": {
-    "fails": 6
+    "fails": 7
   },
   "reg_924f99eb": {
-    "hash": "91086408c4c20ee8c6d3e52666d3ea6edce0708d15dc73cb16366cd64cb8d152",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "f2bf694bae7db5a854788bbcb0702ee110a8cda6c5a6b542196c45152df491bc",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_e1bca6fe": {
     "hash": "180beb350224199a79029f3112b6633bcdd10591272313fcbe9435c77c109495",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_41ed5893": {
-    "hash": "43e3e6ad0b3d3403696a7d1ededb9d241c9f10432741be69cd76b0e135e84294",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "a9efda11893b5e37db0a996f7309cd7dd88dacd5d2fa93f94d585155d10ad78a",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_0b478604": {
     "hash": "494666b109969aa6d046b1ad61d165235dac3f991db47d1edb0dc84649d64a44",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_59fd0125": {
     "hash": "6e3de2d90980990f9b1eb6b94964d5c3936710127f05a4c6b0b6231334fd8093",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_7022d65d": {
     "hash": "3b47e9d3fe44af30cb215f5084a0a989d9ab72fa3c15ad15f613157a18df9dd1",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_4558464a": {
-    "hash": "e21256519312833e1bfb64676efb7255b8242db8c7f0dd44e6a3657fbfeadf17",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "12c729ec739e821eb3b01a2fd5b2553da811d2ae999fdee560d275a92e9dd537",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_d1ddd6b1": {
-    "hash": "d39b6d62c77427f03e33a7a95855495b26cc11dfe0593d3c8709d48c296ca243",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "77bdaa68813ab0485860cee9119fcb40bcbd37499d24cda330593714cdfcb41a",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_43469408": {
     "hash": "a3534d3500f0fcc551fea3453fef3515e3c3fa9a86c22745e22dfbba536137e9",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_c4649de9": {
     "hash": "c4b6da18c2453c77460aac146423e837a1cfcd3d8b961bda5a78b59697994878",
     "checkedAt": "2026-11-16T20:47:02Z",
-    "fails": 1
+    "fails": 2
   },
   "reg_8352b41d": {
     "hash": "5478c478730a1186b405b3f416815ef5035009cdf5ac946be0d8bf50c50fecce",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_7f3da213": {
     "hash": "d4f66d264241bddc0edeea2c7857fd28fb2c96a939e0ad4c475e18869f20d0d8",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_40c560bc": {
-    "fails": 6
+    "fails": 7
   },
   "reg_364c705d": {
     "hash": "064ec45d8872f7d53fb499e75edc118cd461148a455d4b9f5b9f374339a68a46",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_522c92c0": {
     "hash": "eb89a83356a003c6de26f1506fe0668a670d481eb53782432caffe9c2fb80bc8",
     "checkedAt": "2026-11-23T20:48:20Z",
-    "fails": 0
+    "fails": 1
   },
   "reg_5c01ac29": {
     "hash": "3cfbc8910219f908fd286ce3eb613f7550d938a2abe7c553bdb638a42a1f6d27",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_649f497a": {
-    "hash": "81e286dbe2061af9d310850e8fd3ccf9fe1cf9973854f6ea6bb45d6bc83103ba",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "251389522f63747aa90d21ac0e0dbfee3c90f5fdd5a8ce271af196dec6649ffb",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_bd35ec76": {
-    "hash": "b6a72ac90c56ef32990475fda31ae7e90eee2dd1ad5c24664275d277502f97fc",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "65b51bd46fdfbfbd5f561cd48178fd28d93ff8fb87f77e6ad0621db2f08a018c",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_3289f93f": {
-    "fails": 6
+    "fails": 7
   },
   "reg_f3dbbf2a": {
-    "hash": "efb5247ad6a9ad6dd2dc946467423041f5410901a810278c5d74fab417ab1e78",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "1ebd0d56c541ecac997cf448c0483b042471212c8da4a8ae8da4ac92f18a7b07",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_e2d76195": {
     "hash": "ed434d239492bb00decdf95adc94d31b5434c88fdeb68b322aa0a96e1c1f1f7a",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_42c5aaf2": {
-    "hash": "85bebdc0be4a00a3b4f367bf799ec4faa469f6359240d28735a5b64458d797ed",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "0eb9e2b35a672627b0cfa24fa10b7af2c60b62802afdeb3f773d6b7c659478cf",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_57322507": {
-    "fails": 6
+    "fails": 7
   },
   "reg_62312892": {
-    "hash": "36efbaa18f900b35c21cdb9b5f943dc9540173a1b9ac3f2a7ff50189a6586212",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "3693023dd4db42d4a122b4c43bee084d0bd1c0da61be6ae963a38e313903b010",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_6f9b0736": {
-    "fails": 6
+    "fails": 7
   },
   "reg_2f94c01e": {
     "hash": "4314a180989f804b501957e1da4988dd7455d7cd70ca65d2e86aebb82397c755",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_6f38ed42": {
-    "hash": "b180495e3d138cd4aa347d8ea7b9907f4b21cb14e67937a7cf386b1c0690c83a",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "bf08cfc0896fd3b62639fed223b626e43ff4f5197b91200959471121fb5d3d37",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_f6f4152d": {
-    "hash": "c3d34e33efa9f1543ca5eb1d11e6ed3d489ccb6b514e4c65fbc13669b5468d6d",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "2dd6c97f68bb8242e549dd998140c1b19df39f782d457de4fed8e32f40ca73d7",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_42f9d507": {
-    "hash": "989d36ac97afc7eb1b94599876963cb0f2ff62cad35f2cf5bb7ad6cc662b2de1",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "63625e75d86eb050811404f131c562e6a6979f85459cccb2803c06a6c7e07f29",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_a3bac84b": {
     "hash": "90cecfa3aa1f4a20a18e4f5d32111c77be76bf5a78a2e85b73aa4a9f92ca31a8",
     "checkedAt": "2026-11-16T20:47:02Z",
-    "fails": 1
+    "fails": 2
   },
   "reg_24290eae": {
-    "hash": "3c675c7c994d4d538110744ab945c92196f9c1b7297731119ec5b1f37f15d2c9",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "5efdd456f92fe83a836a42fdc1f75e84d2c5b03a22ba32b19a0a276bb688b735",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_420445f9": {
-    "hash": "0f98c05e84c4548604d50acba6dc61cb4e6bef068422bc6cb4f14ac62a84c60a",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "hash": "af3d8708ff4f260ca5c3a663f9e829301dfd13ffedd73ac678b750567740078f",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_311a60ec": {
     "hash": "7be602ee5c17e6076e0f74cf54bda3f217f3937e7b279d03b82b358f501b9a4c",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   },
   "reg_df307455": {
-    "fails": 6
+    "fails": 7
   },
   "reg_17627b26": {
     "hash": "42dc9a176935c0a0868e3f9733fd0e29fd1f7a067df6a0d6f62ad90458559255",
-    "checkedAt": "2026-11-23T20:48:20Z",
+    "checkedAt": "2026-11-30T01:52:02Z",
     "fails": 0
   }
 }
