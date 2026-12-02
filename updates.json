@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T09:19:47Z",
+  "generatedAt": "2026-12-02T15:59:59Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,8 +10,8 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
-      "status": "ok",
+      "checkedAt": "2026-12-02T15:59:59Z",
+      "status": "changed",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
     {
@@ -20,8 +20,8 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
-      "status": "ok",
+      "checkedAt": "2026-12-02T15:59:59Z",
+      "status": "changed",
       "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
     },
     {
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,7 +123,7 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -325,7 +325,7 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -403,7 +403,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -455,7 +455,7 @@
       "careers": [
         "physio"
       ],
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -481,7 +481,7 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     },
@@ -598,55 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-01T09:19:47Z",
+      "checkedAt": "2026-12-02T15:59:59Z",
       "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "*Numbers below are current as of FY 25-26 234 Accredited programs of study 98 Accredited education providers 17,000+ Skills assessments completed (FY24-25) Previous Previous Read our Annual Report Updates 1 2 Nurse Pract"
-      ],
-      "removed": [
-        "*Numbers below are current as of FY 25-26 234 Accredited programs of study 98 Accredited education providers 17,000+ Skills assessments completed (FY24-25) Previous Previous Read our Annual Report Updates 1 2 Nurse Pract",
-        "Read update Aug 10 2026 Skilled Migration That’s a wrap on the 2026 National Nursing Forum The forum provided a valuable opportunity to connect with nurses, educators, regulators and sector leaders, share insights, and c"
-      ],
-      "id": "reg_43469408",
-      "country": "Australia",
-      "title": "ANMAC — skills assessment for nurses and midwives",
-      "url": "https://www.anmac.org.au/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "nurse",
-        "midwife"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Pharmacist scopes of practice What you can expect from your pharmacist Make a complaint or raise a concern about a pharmacist Qualifications and training Resources & publications Decisions of the Health Practitioners Dis",
-        "If you need to contact the Pharmacy Council urgently, please call +64 4 495 0330 Read our latest newsletter here Consultation on proposed changes to fees and levy for 2027/2028 now open – read the consultation document h"
-      ],
-      "removed": [
-        "Pharmacist scopes of practice What you can expect from your pharmacist Make a complaint or raise a concern about a pharmacist Qualifications and training Resources & publications Decisions of the Health Practitioners Dis",
-        "For any queries or assistance during this time, please contact [email protected] and we will respond during office hours.",
-        "Read our latest newsletter here Consultation on proposed changes to fees and levy for 2027/2028 now open – read the consultation document here Welcome Nau mai, haere mai We protect the health, safety and wellbeing of the"
-      ],
-      "id": "reg_5c01ac29",
-      "country": "New Zealand",
-      "title": "Pharmacy Council of New Zealand",
-      "url": "https://www.pharmacycouncil.org.nz/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "pharmacist"
-      ]
-    },
     {
       "kind": "change",
       "added": [
@@ -1655,6 +1612,45 @@
       "careers": [
         "dentist"
       ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are curr",
+        "We are working to resolve the issue and apologise for the inconvenience.",
+        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "id": "nz_visas",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — visa and residence information",
+      "url": "https://www.immigration.govt.nz/",
+      "detectedAt": "2026-12-02T15:59:59Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are curr",
+        "We are working to resolve the issue and apologise for the inconvenience.",
+        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
+        "Enter your details so we c"
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
+        "Enter your details so we can show information that is relevant to you.",
+        "When you get your visa Your visa is valid from: the date you enter New Zealand, if you are outside New Zealand, or the date you get your visa, if you are already in New Zealand."
+      ],
+      "id": "nz_aeWV",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Accredited Employer Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "detectedAt": "2026-12-02T15:59:59Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
   ],
   "failures": [
@@ -1719,7 +1715,7 @@
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
     }
   ],
-  "newChangesDetected": 39,
+  "newChangesDetected": 40,
   "checksSucceeded": 5,
   "checksFailed": 10
 }
