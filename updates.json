@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:59:59Z",
+  "generatedAt": "2026-12-03T20:29:48Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,7 +10,7 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "changed",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
@@ -20,8 +20,8 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
-      "status": "changed",
+      "checkedAt": "2026-12-03T20:29:48Z",
+      "status": "ok",
       "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
     },
     {
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,7 +123,7 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -325,7 +325,7 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -403,7 +403,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -455,7 +455,7 @@
       "careers": [
         "physio"
       ],
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -481,7 +481,7 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     },
@@ -598,33 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-02T15:59:59Z",
+      "checkedAt": "2026-12-03T20:29:48Z",
       "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "View all November 12, 2026 Pharmacy Technicians Results of Recent Pharmacy Technician Examination Results of the recent Pharmacy Technician Qualifying Examination - September 2026, listing PEBC ID of candidates who have ",
-        "October 15, 2026 Pharmacy Technicians Pharmacy Technician Qualifying Examination Applications The online applications are now OPEN for the April 2027 Pharmacy Technician Qualifying Examination."
-      ],
-      "removed": [
-        "View all October 15, 2026 Pharmacy Technicians Pharmacy Technician Qualifying Examination Applications The online applications are now OPEN for the April 2027 Pharmacy Technician Qualifying Examination.",
-        "March 9, 2026 Pharmacists, Pharmacy Technicians Welcoming New Leadership at PEBC Pharmacy Examining Board of Canada Appoints Richard Piticco as Chief Executive Officer...."
-      ],
-      "id": "reg_649f497a",
-      "country": "Canada",
-      "title": "Pharmacy Examining Board of Canada (PEBC)",
-      "url": "https://www.pebc.ca/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "pharmacist"
-      ]
-    },
     {
       "kind": "change",
       "added": [
@@ -1651,6 +1630,26 @@
       "detectedAt": "2026-12-02T15:59:59Z",
       "status": "needs_human_review",
       "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
+        "27 Nov 2026 Electronic monitoring available for some immigration cases Immigration Compliance can now apply to use electronic monitoring instead of detention in some cases, including when a person is unlawfully in New Ze",
+        "27 Nov 2026 Two ways of showing your commitment for Permanent Resident Visa to be suspended from 30 May 2027 The Minister of Immigration is providing 6 months' notice that 2 older investment and business ways of showing "
+      ],
+      "removed": [
+        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
+        "27 Nov 2026 Two ways of showing your commitment for Permanent Resident Visa to be suspended from 30 May 2027 The Minister of Immigration is providing 6 months' notice that 2 older investment and business ways of showing ",
+        "All announcements Top visas Visitor Visa People travelling on a passport from some countries must apply for a Visitor Visa to visit New Zealand."
+      ],
+      "id": "nz_visas",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — visa and residence information",
+      "url": "https://www.immigration.govt.nz/",
+      "detectedAt": "2026-12-03T20:29:48Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
   ],
   "failures": [
@@ -1715,7 +1714,7 @@
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
     }
   ],
-  "newChangesDetected": 40,
+  "newChangesDetected": 39,
   "checksSucceeded": 5,
   "checksFailed": 10
 }
