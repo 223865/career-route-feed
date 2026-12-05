@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T20:29:48Z",
+  "generatedAt": "2026-12-05T02:21:54Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,7 +10,7 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "changed",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
@@ -20,9 +20,9 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
-      "status": "ok",
-      "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
+      "checkedAt": "2026-12-05T02:21:54Z",
+      "status": "changed",
+      "title": "Accredited Employer Work Visa » Immigration New Zealand"
     },
     {
       "id": "nz_smctech",
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,7 +123,7 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -325,7 +325,7 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -403,7 +403,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -455,7 +455,7 @@
       "careers": [
         "physio"
       ],
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -481,7 +481,7 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     },
@@ -598,54 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-03T20:29:48Z",
+      "checkedAt": "2026-12-05T02:21:54Z",
       "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "I want my pharmacy qualification recognised in Australia (so I can live or work in Australia) Skills Assessment I want to sit the CAOP® or OPRA® exam CAOP or KAPS I want to sit the Australian Intern Written Exam Intern W",
-        "Learn more Upcoming exam information 2026 Registration period Exam date Results Released Intern Written exam 4 August - 21 September 20 - 21 October 3 December The OPRA® exam 18 August - 19 October 23 - 25 November 22 De"
-      ],
-      "removed": [
-        "I want my pharmacy qualification recognised in Australia (so I can live or work in Australia) Skills Assessment I want to sit the CAOP® or OPRA® exam CAOP or KAPS I want to sit the Australian Intern Written Examination I",
-        "Learn more Upcoming exam information 2026 Registration period Exam date Results Released Intern Written exam 4 August - 21 September 20 - 21 October 3 December The OPRA® exam 8 April - 15 June 13 - 15 July 11 August The "
-      ],
-      "id": "reg_bd35ec76",
-      "country": "Australia",
-      "title": "Australian Pharmacy Council",
-      "url": "https://www.pharmacycouncil.org.au/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "pharmacist"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Latest Insights See more news 16 November 2026 Releases Express FLYR: your fast track to practising physiotherapy in Australia Learn more about Express FLYR: your fast track to practising physiotherapy in Australia 13 No",
-        "About us The Council The Village Our People Our Board Governance Strategic Plan Annual Reports Reconciliation Journey Careers Complaints ESG Framework Resources Australian University Programs Accredited CPD Physioplus Em"
-      ],
-      "removed": [
-        "Latest Insights See more news 26 October 2026 News Trusted partners.",
-        "About us The Council The Village Our People Our Board Governance Strategic Plan Annual Reports Reconciliation Journey Careers Complaints ESG Framework Resources Australian University Programs Accredited CPD Physioplus Em"
-      ],
-      "id": "reg_42c5aaf2",
-      "country": "Australia",
-      "title": "Australian Physiotherapy Council",
-      "url": "https://physiocouncil.com.au/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "physio"
-      ]
-    },
     {
       "kind": "change",
       "added": [
@@ -1650,6 +1608,48 @@
       "detectedAt": "2026-12-03T20:29:48Z",
       "status": "needs_human_review",
       "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade ISSUED: FRIDAY 04 DEC 2026, 08:00 AM NZDT From 08:00 to 20:00 Sunday 06 December (NZDT), you will not be able to st",
+        "Check the applications affected by this upgrade: Planned upgrades for 2026 Working holiday visas unavailable ISSUED: WEDNESDAY 02 DEC 2026, 12:00 PM NZDT Working holiday visa applications and forms are currently unavaila",
+        "We are working to resolve the issue and expect to update on Monday 7 December.",
+        "We apologise for the inconvenience."
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are curr",
+        "We are working to resolve the issue and apologise for the inconvenience.",
+        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "id": "nz_visas",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — visa and residence information",
+      "url": "https://www.immigration.govt.nz/",
+      "detectedAt": "2026-12-05T02:21:54Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade ISSUED: FRIDAY 04 DEC 2026, 08:00 AM NZDT From 08:00 to 20:00 Sunday 06 December (NZDT), you will not be able to st",
+        "Check the applications affected by this upgrade: Planned upgrades for 2026 Working holiday visas unavailable ISSUED: WEDNESDAY 02 DEC 2026, 12:00 PM NZDT Working holiday visa applications and forms are currently unavaila",
+        "We are working to resolve the issue and expect to update on Monday 7 December.",
+        "We apologise for the inconvenience."
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are curr",
+        "We are working to resolve the issue and apologise for the inconvenience.",
+        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "id": "nz_aeWV",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Accredited Employer Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "detectedAt": "2026-12-05T02:21:54Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
   ],
   "failures": [
@@ -1714,7 +1714,7 @@
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
     }
   ],
-  "newChangesDetected": 39,
+  "newChangesDetected": 38,
   "checksSucceeded": 5,
   "checksFailed": 10
 }
