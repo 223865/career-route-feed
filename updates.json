@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:34:25Z",
+  "generatedAt": "2026-12-07T01:48:10Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,8 +10,8 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "ok",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
     {
@@ -20,9 +20,9 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "ok",
-      "title": "Accredited Employer Work Visa » Immigration New Zealand"
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
+      "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
     },
     {
       "id": "nz_smctech",
@@ -30,8 +30,8 @@
       "name": "Immigration New Zealand — Skilled Migrant Category trades and technician pathway",
       "url": "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/skilled-residence-pathways-in-new-zealand/skilled-migrant-category-pathway-to-residence/",
       "priority": "weekly",
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "ok",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
       "title": "Getting New Zealand residence through the Skilled Migrant Category (SMC) :: Immigration New Zealand"
     },
     {
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-06T01:34:25Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-06T01:34:25Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,8 +123,8 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "manual_check",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "check_failed",
       "title": ""
     },
     {
@@ -136,7 +136,7 @@
       "careers": [
         "plumber"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "changed",
       "title": "Plumbers, Gasfitters and Drainlayers Board | PGDB"
     },
@@ -149,7 +149,7 @@
       "careers": [
         "electrician"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Electrical Workers Registration Board"
     },
@@ -164,7 +164,7 @@
         "teacher_sec",
         "teacher_ece"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Qualification evaluation fees - NZQA"
     },
@@ -179,8 +179,8 @@
         "teacher_sec",
         "teacher_ece"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
       "title": "Home"
     },
     {
@@ -202,7 +202,7 @@
         "radiographer",
         "dentist"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Canadian Information Centre for International Credentials"
     },
@@ -217,7 +217,7 @@
         "teacher_sec",
         "teacher_ece"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "International Credential Evaluation Services | NACES Member - WES"
     },
@@ -232,8 +232,8 @@
         "teacher_sec",
         "teacher_ece"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "ok",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
       "title": "AITSLAITSL - Australian Institute for Teaching and School Leadership"
     },
     {
@@ -245,8 +245,8 @@
       "careers": [
         "nurse"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
       "title": "Home"
     },
     {
@@ -258,8 +258,8 @@
       "careers": [
         "nurse"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
       "title": "Start your nursing journey in Canada. - National Nursing Assessment Service"
     },
     {
@@ -272,8 +272,8 @@
         "nurse",
         "midwife"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "ok",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
       "title": "ANMAC | For a safe, capable nursing and midwifery workforce"
     },
     {
@@ -286,7 +286,7 @@
         "nurse",
         "midwife"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "check_failed",
       "title": "Nursing and Midwifery Board of Australia - Home"
     },
@@ -299,7 +299,7 @@
       "careers": [
         "midwife"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Home Page - Midwifery Council"
     },
@@ -312,8 +312,8 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "ok",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
       "title": "Medical Council of New Zealand · Te Kaunihera Rata o Aotearoa"
     },
     {
@@ -325,8 +325,8 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "manual_check",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "check_failed",
       "title": ""
     },
     {
@@ -338,8 +338,8 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "ok",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
       "title": "Australian Medical Council | The AMC’s purpose is to ensure that standards of education, training and assessment of the medical profession promote and protect the health of the Australian community."
     },
     {
@@ -351,7 +351,7 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "check_failed",
       "title": "Medical Board of Australia - Home"
     },
@@ -364,7 +364,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Home-Page - Pharmacy Council NZ - Public Site"
     },
@@ -377,7 +377,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "changed",
       "title": "Home - PEBC"
     },
@@ -390,7 +390,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "changed",
       "title": "Home | Australian Pharmacy Council"
     },
@@ -403,8 +403,8 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "manual_check",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "check_failed",
       "title": ""
     },
     {
@@ -416,8 +416,8 @@
       "careers": [
         "physio"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
       "title": "Home - Physiotherapy Board of New Zealand"
     },
     {
@@ -429,7 +429,7 @@
       "careers": [
         "physio"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Home - Canadian Alliance of Physiotherapy RegulatorsCareer OpportunitiesVolunteer Opportunities"
     },
@@ -442,7 +442,7 @@
       "careers": [
         "physio"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "changed",
       "title": "Australian Physiotherapy Council • Ensuring the quality of tomorrow's physios"
     },
@@ -455,9 +455,9 @@
       "careers": [
         "physio"
       ],
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "manual_check",
-      "title": ""
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
+      "title": "Physiotherapy Board of Australia - Home"
     },
     {
       "id": "reg_62312892",
@@ -468,8 +468,8 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
       "title": "Home | Medical Sciences Council of New Zealand"
     },
     {
@@ -481,8 +481,8 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "manual_check",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "check_failed",
       "title": ""
     },
     {
@@ -494,8 +494,8 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "ok",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "changed",
       "title": "Home | AIMS"
     },
     {
@@ -507,8 +507,8 @@
       "careers": [
         "radiographer"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
       "title": "Home | Medical Radiation Technologists Board"
     },
     {
@@ -520,7 +520,7 @@
       "careers": [
         "radiographer"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "changed",
       "title": "Canadian Association of Medical Radiation Technologists"
     },
@@ -533,7 +533,7 @@
       "careers": [
         "radiographer"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "changed",
       "title": "Home - ASMIRTsearchclosechevron-rightchevron-downshopping-cartphonefacebookbarsenvelopelinkedininstagramuser-o"
     },
@@ -546,7 +546,7 @@
       "careers": [
         "radiographer"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "check_failed",
       "title": "Medical Radiation Practice Board of Australia - Home"
     },
@@ -559,7 +559,7 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "changed",
       "title": "Protecting the health and safety of patients » Dental Council"
     },
@@ -572,8 +572,8 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
-      "status": "changed",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "ok",
       "title": "Home - The National Dental Examining Board of Canada"
     },
     {
@@ -585,7 +585,7 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-11-30T01:52:02Z",
+      "checkedAt": "2026-12-07T01:48:10Z",
       "status": "ok",
       "title": "Home | The Australian Dental Council"
     },
@@ -598,312 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-06T01:34:25Z",
-      "status": "manual_check",
+      "checkedAt": "2026-12-07T01:48:10Z",
+      "status": "check_failed",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "Search the public register Register online Log in Menu Pre-registration About the professions Aotearoa NZ graduate - How to register Internationally qualified - How to register Online examination Already registered Recer",
-        "Search News View all News release Feedback on medical laboratory science scope of practice review 11 November 2026 Earlier this year the Council asked practitioners, stakeholders and members of the public to share their ",
-        "The feedback received has now been reviewed, and a summary report of the responses is available below.",
-        "News release Consultation: proposed changes to medical laboratory science practitioner fees 2027/28 15 October 2026 The Council is consulting on a proposal to increase medical laboratory science (MLS) practitioner fees f"
-      ],
-      "removed": [
-        "Internationally qualified: for information about how to register and provide referee details click the link: Pre-registration > Internationally qualified and view documents required.",
-        "× Search the public register Register online Log in Menu Pre-registration About the professions Aotearoa NZ graduate - How to register Internationally qualified - How to register Online examination Already registered Rec",
-        "Search News View all News release Consultation: proposed changes to medical laboratory science practitioner fees 2027/28 15 October 2026 The Council is consulting on a proposal to increase medical laboratory science (MLS"
-      ],
-      "id": "reg_62312892",
-      "country": "New Zealand",
-      "title": "Medical Sciences Council of New Zealand",
-      "url": "https://www.mscouncil.org.nz/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "mls"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "MEMBER CENTRE ACTIVATE MY ACCOUNT Latest News view all Tribute to Robert (Bob) Dow FAIMS 13 November 2026 tribute to past member bruce dow, member, FAIMS, Life Member, Read more Celebrating a decade of service: Thank you",
-        "Read more 2026 QLD Branch Annual Meeting 13 October 2026 13 October 2026 Read more Upcoming Events view all QLD Tropical Division AGM and Pathology Week Webinar 17/11/26 Register AIMS TAS Branch Scientific Meeting 21/11/"
-      ],
-      "removed": [
-        "MEMBER CENTRE ACTIVATE MY ACCOUNT Latest News view all Celebrating a decade of service: Thank you, Denise Jackson 06 November 2026 Celebrating a decade of service: Thank you, Denise Jackson, AIMS President Read more Cele",
-        "Read more 2026 QLD Branch Annual Meeting 13 October 2026 13 October 2026 Read more 2026 QLD Branch Annual Meeting 17 September 2026 17 September 2026 Read more Every Medical Laboratory Scientist Counts in the 2026 Census",
-        "Read more Upcoming Events view all VIC Branch Pre-analytical in Pathology 10/11/26 Register SA/NT Branch Webinar: Transfusion in the field 13/11/26 Register QLD Tropical Division AGM and Pathology Week Webinar 17/11/26 R"
-      ],
-      "id": "reg_2f94c01e",
-      "country": "Australia",
-      "title": "Australian Institute of Medical and Clinical Scientists (AIMS)",
-      "url": "https://www.aims.org.au/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "mls"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "View More Latest News View All News November 16, 2026 Member Monday – Sarah Burley Meet Your Fellow Members This series celebrates the people behind the profession and offers an opportunity to learn from and connect with",
-        "November 14, 2026 MRT Week Picture Reveal #6 MRT Week Picture Reveal #6 Click the link below to play our MRT Week picture reveal for today!",
-        "November 13, 2026 MRT Week Picture Reveal #5 MRT Week Picture Reveal #5 Click the link below to play our MRT Week picture reveal for today!",
-        "What is the remote used for?"
-      ],
-      "removed": [
-        "View More Latest News View All News November 9, 2026 Member Monday – Asha Johal Special Edition Member Monday: Meet Asha Johal!",
-        "In recognition of Remembrance Day this week on November 11th, we’re featuring a special edition of Member Monday… Read More...",
-        "November 9, 2026 A Message from the CEO: Happy MRT Week 2026!"
-      ],
-      "id": "reg_f6f4152d",
-      "country": "Canada",
-      "title": "Canadian Association of Medical Radiation Technologists (CAMRT)",
-      "url": "https://www.camrt.ca/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "radiographer"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Membership Membership Member benefits Practice resources & position statements CPD CPD Events ASMIRT ELEARNING Certification Advanced Practice Fellowship ASMIRT Conferences CPD endorsements CPD corporate & subscriber sch",
-        "3 September 2026 Read More 1 2 3 … 20 Next » Upcoming Events (view all) IV Cannulation and Radiographic Contrast Media Workshop 05 Dec 2026 Read More Anaphylaxis Recognition and Management Workshop 12 Dec 2026 Read More ",
-        "Subscription Form Contact Name Email SUBSCRIBE I agree to receive emails* ASMIRT CONTACT US Australian Society of Medical Imaging and Radiation Therapy Suite 1040-1044 (Level 10), 1 Queens Road Melbourne VIC 3004 Austral"
-      ],
-      "removed": [
-        "Membership Membership Member benefits Practice resources & position statements CPD CPD Events ASMIRT ELEARNING Certification Advanced Practice Fellowship ASMIRT Conferences CPD endorsements CPD corporate & subscriber sch",
-        "3 September 2026 Read More eLearning - One Free Course Vouchers 25 August 2026 Read More 1 2 3 … 20 Next » Upcoming Events (view all) VIC CEC Double Exposure: Two Workshops - One PD Day 14 Nov 2026 Read More Dorothy Lori",
-        "Subscription Form Updates Name Email SUBSCRIBE I agree to receive emails* ASMIRT CONTACT US Australian Society of Medical Imaging and Radiation Therapy Suite 1040-1044 (Level 10), 1 Queens Road Melbourne VIC 3004 Austral"
-      ],
-      "id": "reg_42f9d507",
-      "country": "Australia",
-      "title": "ASMIRT — skills assessment",
-      "url": "https://www.asmirt.org/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "radiographer"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "I want to practise in New Zealand News and Updates View all NOVEMBER 12, 2026 Consultation outcome on updated standards framework published Consultation OCTOBER 28, 2026 Notice of new overseas registrants recertification"
-      ],
-      "removed": [
-        "I want to practise in New Zealand News and Updates View all OCTOBER 28, 2026 Notice of new overseas registrants recertification programme for oral health practitioners Update OCTOBER 14, 2026 Consultation on proposed upd"
-      ],
-      "id": "reg_24290eae",
-      "country": "New Zealand",
-      "title": "Dental Council of New Zealand",
-      "url": "https://www.dcnz.org.nz/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "dentist"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "See all frequently asked questions → VISIT RESOURCES FOR MORE INFORMATION UPCOMING DATES Assessment of Clinical Judgement (ACJ) AUSTRALIA NEW ZEALAND Exam Date 5 May, 2027 Registration Deadline 05 April, 2027 21:00 ET Re"
-      ],
-      "removed": [
-        "See all frequently asked questions → VISIT RESOURCES FOR MORE INFORMATION UPCOMING DATES Virtual OSCE AUSTRALIA IRELAND Exam Date 1 March, 2027 Registration Deadline 18 January, 2027 21:00 ET Registration open date: 10 N"
-      ],
-      "id": "reg_420445f9",
-      "country": "Canada",
-      "title": "National Dental Examining Board of Canada (NDEB)",
-      "url": "https://ndeb-bned.ca/",
-      "detectedAt": "2026-11-16T20:47:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "dentist"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a"
-      ],
-      "removed": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
-        "11 Nov 2026 Technical issue affecting Parent Category November draw The technical issue that affected the 10 November 2026 Parent Category draw has been resolved."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-11-17T20:49:06Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade Issued: Monday 16 Nov 2026, 04:00 pm NZDT From 05:00 to 07:30 Thursday 19 November (NZDT), you cannot access some v",
-        "Wait for 30 minutes and try again.",
-        "Check the applications affected by this upgrade: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-11-18T20:50:59Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
-        "When you get your visa Your visa is valid from: the date you enter New Zealand, if you are outside New Zealand, or the date you get your visa, if you are already in New Zealand.",
-        "You must leave New Zealand before your visa expires.",
-        "When you arrive Entry requirements As part of New Zealand’s entry requirements, everyone must comp"
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade Issued: Monday 16 Nov 2026, 04:00 pm NZDT From 05:00 to 07:30 Thursday 19 November (NZDT), you cannot access some v",
-        "Wait for 30 minutes and try again.",
-        "Check the applications affected by this upgrade: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "id": "nz_aeWV",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — Accredited Employer Work Visa",
-      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
-      "detectedAt": "2026-11-18T20:50:59Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
-        "17 Nov 2026 MBIE operation targets employment and immigration risks in Gisborne Teams from the Ministry of Business, Innovation and Employment (MBIE) last week carried out an operation in Gisborne to assess compliance wi"
-      ],
-      "removed": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
-        "12 Nov 2026 Visa waiver travel suspended for Kuwait nationals The Minister of Immigration has temporarily suspended visa waiver travel for people travelling on Kuwait passports."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-11-19T20:49:20Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade Issued: Friday 20 Nov 2026, 08:00 am NZDT From 08:00 to 23:59 Sunday 22 November (NZDT) and for 30 minutes between ",
-        "Check the applications affected by this upgrade: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-11-20T20:46:30Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade Issued: Friday 20 Nov 2026, 08:00 am NZDT From 08:00 to 23:59 Sunday 22 November (NZDT) and for 30 minutes between ",
-        "Check the applications affected by this upgrade: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
-        "Enter your details so we can show information that is relevant"
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
-        "Enter your details so we can show information that is relevant to you.",
-        "When you get your visa Your visa is valid from: the date you enter New Zealand, if you are outside New Zealand, or the date you get your visa, if you are already in New Zealand."
-      ],
-      "id": "nz_aeWV",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — Accredited Employer Work Visa",
-      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
-      "detectedAt": "2026-11-20T20:46:30Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade Issued: Friday 20 Nov 2026, 08:00 am NZDT From 08:00 to 23:59 Sunday 22 November (NZDT) and for 30 minutes between ",
-        "Check the applications affected by this upgrade: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-11-22T20:40:42Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
-        "Enter your details so we can show information that is relevant to you.",
-        "When you get your visa Your visa is valid from: the date you enter New Zealand, if you are outside New Zealand, or the date you get your visa, if you are already in New Zealand.",
-        "You must leave New Zealand before your visa expires."
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade Issued: Friday 20 Nov 2026, 08:00 am NZDT From 08:00 to 23:59 Sunday 22 November (NZDT) and for 30 minutes between ",
-        "Check the applications affected by this upgrade: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
-        "Enter your details so we can show information that is relevant"
-      ],
-      "id": "nz_aeWV",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — Accredited Employer Work Visa",
-      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
-      "detectedAt": "2026-11-22T20:40:42Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
-        "19 Nov 2026 Parent category November 2026 draw The November 2026 parent category draw has now been completed, and all successful people have been issued an invitation to apply for a Parent Resident Visa.",
-        "17 Nov 2026 MBIE operation targets employment and immigration risks in Gisborne Teams from the Ministry of Business, Innovation and Employment (MBIE) last week carried out an operation in Gisborne to assess compliance wi"
-      ],
-      "removed": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
-        "17 Nov 2026 MBIE operation targets employment and immigration risks in Gisborne Teams from the Ministry of Business, Innovation and Employment (MBIE) last week carried out an operation in Gisborne to assess compliance wi",
-        "All announcements Top visas Visitor Visa People travelling on a passport from some countries must apply for a Visitor Visa to visit New Zealand."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-11-23T20:48:20Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
     {
       "kind": "change",
       "added": [
@@ -1650,45 +1350,326 @@
       "detectedAt": "2026-12-05T02:21:54Z",
       "status": "needs_human_review",
       "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21:00 and 23:00 on Wednesday 9 December 2026 (NZST), s",
+        "You should save and exit any draft applications before this time.",
+        "See the list of applications affected: Planned upgrades for 2026 Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are currently unavailable.",
+        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade ISSUED: FRIDAY 04 DEC 2026, 08:00 AM NZDT From 08:00 to 20:00 Sunday 06 December (NZDT), you will not be able to st",
+        "Check the applications affected by this upgrade: Planned upgrades for 2026 Working holiday visas unavailable ISSUED: WEDNESDAY 02 DEC 2026, 12:00 PM NZDT Working holiday visa applications and forms are currently unavaila",
+        "Process to apply For employers Login Visit Toro Study Ako Work Mahi Live Ora About us Immigration New Zealand Apply now to visit, study, work or live in New Zealand Latest announcements All announcements 3 Dec 2026 Inves"
+      ],
+      "id": "nz_visas",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — visa and residence information",
+      "url": "https://www.immigration.govt.nz/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21:00 and 23:00 on Wednesday 9 December 2026 (NZST), s",
+        "You should save and exit any draft applications before this time.",
+        "See the list of applications affected: Planned upgrades for 2026 Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are currently unavailable.",
+        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade ISSUED: FRIDAY 04 DEC 2026, 08:00 AM NZDT From 08:00 to 20:00 Sunday 06 December (NZDT), you will not be able to st",
+        "Check the applications affected by this upgrade: Planned upgrades for 2026 Working holiday visas unavailable ISSUED: WEDNESDAY 02 DEC 2026, 12:00 PM NZDT Working holiday visa applications and forms are currently unavaila",
+        "Process to apply For employers Login Visit Toro Study Ako Work Mahi Live Ora About us Home Visas Accredited Employer Work Visa Accredited Employer Work Visa Apply for this visa if you have a job offer from an Accredited "
+      ],
+      "id": "nz_aeWV",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Accredited Employer Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21:00 and 23:00 on Wednesday 9 December 2026 (NZST), s",
+        "You should save and exit any draft applications before this time.",
+        "See the list of applications affected: Planned upgrades for 2026 Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are currently unavailable.",
+        "We are working to resolve the issue and expect to update on Monday 7 December."
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "id": "nz_smctech",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Skilled Migrant Category trades and technician pathway",
+      "url": "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/skilled-residence-pathways-in-new-zealand/skilled-migrant-category-pathway-to-residence/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Plumbers, Gasfitters and Drainlayers Board For consumers Search the register Advice for consumers Complaints and disciplinary processes Ask for Licensed (opens in a new tab) For industry Apply for re"
+      ],
+      "removed": [
+        "Skip to main content Plumbers, Gasfitters and Drainlayers Board For consumers Search the register Advice for consumers Complaints and disciplinary processes Ask for Licensed (opens in a new tab) For industry Apply for re"
+      ],
+      "id": "reg_924f99eb",
+      "country": "New Zealand",
+      "title": "Plumbers, Gasfitters and Drainlayers Board",
+      "url": "https://www.pgdb.co.nz/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "plumber"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Explore the latest updates from AITSL View latest news News article 10m Practice share: empowering HALTs for ongoing impact 23 November 2026 News article 5m AITSL Mail: November 2026 17 November 2026 Media release 7m New"
+      ],
+      "removed": [
+        "Explore the latest updates from AITSL View latest news News article 10m Practice share: empowering HALTs for ongoing impact 23 November 2026 News article 5m AITSL Mail: November 2026 16 November 2026 Media release 7m New"
+      ],
+      "id": "reg_7022d65d",
+      "country": "Australia",
+      "title": "AITSL — skills assessment for teachers",
+      "url": "https://www.aitsl.edu.au/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "teacher_pri",
+        "teacher_sec",
+        "teacher_ece"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Upcoming changes to Skilled Migration Services - New portal, fees and assessment names Search Portal Login Contact About Skilled migrants Education providers Accreditation Standards News and Updates ",
+        "*Numbers below are current as of FY 25-26 234 Accredited programs of study 98 Accredited education providers 17,000+ Skills assessments completed (FY24-25) Previous Previous Read our Annual Report Updates 1 2 Nurse Pract"
+      ],
+      "removed": [
+        "Skip to main content Upcoming changes to Skilled Migration Services - New Fees, skills assessment names and portal Search Portal Login Contact About Skilled migrants Education providers Accreditation Standards News and U",
+        "*Numbers below are current as of FY 25-26 234 Accredited programs of study 98 Accredited education providers 17,000+ Skills assessments completed (FY24-25) Previous Previous Read our Annual Report Updates 1 2 Nurse Pract",
+        "Read update Aug 17 2026 Skilled Migration Anmac Skilled Migration Roadshow 2026 We're coming to a city near you!"
+      ],
+      "id": "reg_43469408",
+      "country": "Australia",
+      "title": "ANMAC — skills assessment for nurses and midwives",
+      "url": "https://www.anmac.org.au/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "nurse",
+        "midwife"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Log in Search Site navigation Go to search page Reveal the mobile Menu Standards Registration Support About us Kia ora and welcome Kia ora and welcome Whakahaumaru i te iwi whānui, whakarite kia māta"
+      ],
+      "removed": [
+        "Skip to main content From 1 October 2026, we regulate the physician associate profession in Aotearoa New Zealand Our job is to protect the public by ensuring doctors and physician associates are competent and fit to prac",
+        "Find out more about physician associates and what you need to know [her e] .",
+        "Log in Search Site navigation Go to search page Reveal the mobile Menu Standards Registration Support About us Kia ora and welcome Kia ora and welcome Whakahaumaru i te iwi whānui, whakarite kia mātau, kia tau ki te mahi"
+      ],
+      "id": "reg_7f3da213",
+      "country": "New Zealand",
+      "title": "Medical Council of New Zealand",
+      "url": "https://www.mcnz.org.nz/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "doctor"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "CONTINUE Learn more AMC Test Centre AMC account - sign in/sign up Home About About the AMC Purpose and Values AMC Directors and Ltd Members Governance Acronyms and Glossary of Terms Privacy Policy Contact Annual reports ",
+        "Resources for international medical graduates Frequently asked questions (FAQs) Research & Policy Strategic Projects Publications Strategic Plan Annual reports Good Medical Practice: Professionalism, Ethics and Law(5th e"
+      ],
+      "removed": [
+        "CONTINUE Learn more AMC Test Centre AMC account - sign in/sign up Home About About the AMC Purpose and Values AMC Directors and Ltd Members Governance Acronyms and Glossary of Terms Privacy Policy Contact Annual reports ",
+        "Resources for international medical graduates Frequently asked questions (FAQs) Research & Policy Strategic Projects Publications Strategic Plan Annual reports Good Medical Practice: Professionalism, Ethics and Law(5th e"
+      ],
+      "id": "reg_364c705d",
+      "country": "Australia",
+      "title": "Australian Medical Council (AMC)",
+      "url": "https://www.amc.org.au/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "doctor"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Latest News November 30, 2026 Pharmacists IMPORTANT: Portal Applications and Online Payments Unavailable as of December 7, 2026 Please note that you will NOT be able to pay application fees through the Portal, or use enr",
+        "View all November 30, 2026 Pharmacy Technicians IMPORTANT: Pharmacy Technician International Evaluation Application Unavailable as of December 7, 2026 Please note that the Pharmacy Technician International Evaluation app",
+        "November 26, 2026 Pharmacy Technicians Pharmacy Technician Qualifying Examination Applications The online applications are now CLOSED for the April 2027 Pharmacy Technician Qualifying Examination."
+      ],
+      "removed": [
+        "Latest News November 20, 2026 Pharmacists UPDATE: Portal Online Payments are OPEN Please note that online fee payments have been restored and you are now able to pay existing application fees through the Portal....",
+        "View all November 26, 2026 Pharmacy Technicians Pharmacy Technician Qualifying Examination Applications The online applications are now CLOSED for the April 2027 Pharmacy Technician Qualifying Examination.",
+        "May 1, 2026 Pharmacy Technicians Pharmacy Technician Qualifying Examination Blueprint Before exam day, candidates are encouraged to review the updated blueprint for September 2026...."
+      ],
+      "id": "reg_649f497a",
+      "country": "Canada",
+      "title": "Pharmacy Examining Board of Canada (PEBC)",
+      "url": "https://www.pebc.ca/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "pharmacist"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Learn more 24 November 2026 Creating trusted and connected systems - Prof Lisa Nissen's Sansom Lecture Read more 24 November 2026 Celebrating excellence - Recipients of 2026 APC Dr Erica Sainsbury Awards Read more 10 Nov"
+      ],
+      "removed": [
+        "Learn more 08 October 2026 APC Insights newsletter Read more 07 October 2026 LIPPE Network enters next chapter of leadership and governance Read more 07 October 2026 Why international collaboration matters for Australian"
+      ],
+      "id": "reg_bd35ec76",
+      "country": "Australia",
+      "title": "Australian Pharmacy Council",
+      "url": "https://www.pharmacycouncil.org.au/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "pharmacist"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "The Council The Village Governance Strategic Plan Annual Reports Reconciliation Journey Careers Complaints ESG Framework Insights International Services International Services The Council offers accreditation and assessm",
+        "Getting Started Working in Australia Australian Physiotherapy Entry Pathway Express FLYR Pathway FLYR Pathway Assessment for Skilled Migration Visas Cultural Safety Training Fees and processing times Learning courses for",
+        "Latest Insights See more news 1 December 2026 The art of truth and listening: rethinking cultural safety in accreditation Learn more about The art of truth and listening: rethinking cultural safety in accreditation 26 No",
+        "About us The Council The Village Our People Our Board Governance Strategic Plan Annual Reports Reconciliation Journey Careers Complaints ESG Framework Insights International Services International Accreditation Internati"
+      ],
+      "removed": [
+        "The Council The Village Governance Strategic Plan Annual Reports Reconciliation Journey Careers Complaints ESG Framework Resources Insights International Services International Services The Council offers accreditation a",
+        "Getting Started Working in Australia Australian Physiotherapy Entry Pathway Express FLYR Pathway FLYR Pathway Assessment for Skilled Migration Visas Cultural Safety Training Fees and processing times Learning courses for",
+        "Latest Insights See more news 26 November 2026 News Supporting quality physiotherapy education in Chile Learn more about Supporting quality physiotherapy education in Chile 16 November 2026 Releases Express FLYR: your fa"
+      ],
+      "id": "reg_42c5aaf2",
+      "country": "Australia",
+      "title": "Australian Physiotherapy Council",
+      "url": "https://physiocouncil.com.au/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "physio"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "MEMBER CENTRE ACTIVATE MY ACCOUNT Latest News view all My year as the AIMS Travelling Orator | Kerryn Weekes 04 December 2026 Reflection from 2026 Travelling Orator, speaking, aims volunteer, workshop events Read more Tr",
+        "Read more Upcoming Events view all NSW/ACT Branch and NSW SW Divisions Virtual Seminar Series, December 2026 07/12/26 Register SA/NT Branch Webinar: Transfusion in the field 15/01/27 Register The Australian Journal of Me"
+      ],
+      "removed": [
+        "MEMBER CENTRE ACTIVATE MY ACCOUNT Latest News view all Tribute to Robert (Bob) Dow FAIMS 13 November 2026 tribute to past member bruce dow, member, FAIMS, Life Member, Read more Celebrating a decade of service: Thank you",
+        "Read more 2026 QLD Branch Annual Meeting 13 October 2026 13 October 2026 Read more Upcoming Events view all VIC Branch: The A to Z of Microbiology Series - December 2026 01/12/26 Register NSW/ACT Branch and NSW SW Divisi"
+      ],
+      "id": "reg_2f94c01e",
+      "country": "Australia",
+      "title": "Australian Institute of Medical and Clinical Scientists (AIMS)",
+      "url": "https://www.aims.org.au/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "mls"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "View More Latest News View All News November 30, 2026 Member Monday – Krista Wesley Meet Your Fellow Members This series celebrates the people behind the profession and offers an opportunity to learn from and connect wit",
+        "November 23, 2026 Lundi des membres – Scott Mildenberger Cette série rend hommage aux personnes qui font vivre la profession et vous offre l’occasion d’apprendre aux côtés de techniciens en radiologie médicale (TRM) trav"
+      ],
+      "removed": [
+        "View More Latest News View All News November 23, 2026 Member Monday – Scott Mildenberger Meet Your Fellow Members This series celebrates the people behind the profession and offers an opportunity to learn from and connec",
+        "November 17, 2026 The Ascent 2026 Read More..."
+      ],
+      "id": "reg_f6f4152d",
+      "country": "Canada",
+      "title": "Canadian Association of Medical Radiation Technologists (CAMRT)",
+      "url": "https://www.camrt.ca/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "radiographer"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Membership Membership Member benefits Practice resources & position statements CPD CPD Events ASMIRT ELEARNING Certification Advanced Practice Fellowship ASMIRT Conferences CPD endorsements CPD corporate & subscriber sch",
+        "18 November 2026 Read More Big Thanks for Bigger Celebrations - Take a Look at This Year's NRRTW Stats 11 November 2026 Read More Happy NRRTW and World Radiography Day!",
+        "2 November 2026 Read More 1 2 3 … 21 Next » Upcoming Events (view all) Anaphylaxis Recognition and Management Workshop 15 Dec 2026 Read More Foundations of Leadership in Radiation Oncology (FLiRO) 17 Mar 2027 Read More A",
+        "Subscription Form Contact Name Email SUBSCRIBE I agree to receive emails* ASMIRT CONTACT US Australian Society of Medical Imaging and Radiation Therapy Suite 1040-1044 (Level 10), 1 Queens Road Melbourne VIC 3004 Austral"
+      ],
+      "removed": [
+        "Membership Membership Member benefits Practice resources & position statements CPD CPD Events ASMIRT ELEARNING Certification Advanced Practice Fellowship ASMIRT Conferences CPD endorsements CPD corporate & subscriber sch",
+        "18 November 2026 Read More Big Thanks for Bigger Celebrations - Take a Look at Slices of This Years NRRTW Stats 11 November 2026 Read More Happy NRRTW and World Radiography Day!",
+        "2 November 2026 Read More RadPod: A Not-So ‘Nervous System’ – Better Perceptions in Pain Practice 14 October 2026 Read More Could CT Really Charge 44,000 Phones AND Save the Environment?"
+      ],
+      "id": "reg_42f9d507",
+      "country": "Australia",
+      "title": "ASMIRT — skills assessment",
+      "url": "https://www.asmirt.org/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "radiographer"
+      ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "I want to practise in New Zealand News and Updates View all NOVEMBER 30, 2026 Consultation on proposed compliance framework Consultation NOVEMBER 24, 2026 Consultation on proposed changes to the annual recertification pr"
+      ],
+      "removed": [
+        "I want to practise in New Zealand News and Updates View all NOVEMBER 24, 2026 Consultation on proposed changes to the annual recertification programme Consultation NOVEMBER 12, 2026 Consultation outcome on updated standa"
+      ],
+      "id": "reg_24290eae",
+      "country": "New Zealand",
+      "title": "Dental Council of New Zealand",
+      "url": "https://www.dcnz.org.nz/",
+      "detectedAt": "2026-12-07T01:48:10Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
+      "careers": [
+        "dentist"
+      ]
     }
   ],
   "failures": [
-    {
-      "id": "reg_ac9fccbc",
-      "name": "Red Seal Program",
-      "url": "https://www.red-seal.ca/",
-      "error": "Could not be checked automatically. Open it and check by hand about once a week."
-    },
-    {
-      "id": "reg_40c560bc",
-      "name": "Medical Council of Canada",
-      "url": "https://mcc.ca/",
-      "error": "Could not be checked automatically. Open it and check by hand about once a week."
-    },
-    {
-      "id": "reg_3289f93f",
-      "name": "Pharmacy Board of Australia (AHPRA)",
-      "url": "https://www.pharmacyboard.gov.au/",
-      "error": "Could not be checked automatically. Open it and check by hand about once a week."
-    },
-    {
-      "id": "reg_57322507",
-      "name": "Physiotherapy Board of Australia (AHPRA)",
-      "url": "https://www.physiotherapyboard.gov.au/",
-      "error": "Could not be checked automatically. Open it and check by hand about once a week."
-    },
-    {
-      "id": "reg_6f9b0736",
-      "name": "Canadian Society for Medical Laboratory Science (CSMLS)",
-      "url": "https://www.csmls.org/",
-      "error": "Could not be checked automatically. Open it and check by hand about once a week."
-    },
-    {
-      "id": "reg_df307455",
-      "name": "Dental Board of Australia (AHPRA)",
-      "url": "https://www.dentalboard.gov.au/",
-      "error": "Could not be checked automatically. Open it and check by hand about once a week."
-    },
     {
       "id": "ca_language",
       "name": "IRCC — Express Entry approved language tests",
@@ -1712,9 +1693,57 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_ac9fccbc",
+      "name": "Red Seal Program",
+      "url": "https://www.red-seal.ca/",
+      "error": "page is empty even in a browser (probably blocked)"
+    },
+    {
+      "id": "reg_c4649de9",
+      "name": "Nursing and Midwifery Board of Australia (AHPRA)",
+      "url": "https://www.nursingmidwiferyboard.gov.au/",
+      "error": "page is empty even in a browser (probably blocked)"
+    },
+    {
+      "id": "reg_40c560bc",
+      "name": "Medical Council of Canada",
+      "url": "https://mcc.ca/",
+      "error": "page is empty even in a browser (probably blocked)"
+    },
+    {
+      "id": "reg_522c92c0",
+      "name": "Medical Board of Australia (AHPRA)",
+      "url": "https://www.medicalboard.gov.au/",
+      "error": "page is empty even in a browser (probably blocked)"
+    },
+    {
+      "id": "reg_3289f93f",
+      "name": "Pharmacy Board of Australia (AHPRA)",
+      "url": "https://www.pharmacyboard.gov.au/",
+      "error": "page is empty even in a browser (probably blocked)"
+    },
+    {
+      "id": "reg_6f9b0736",
+      "name": "Canadian Society for Medical Laboratory Science (CSMLS)",
+      "url": "https://www.csmls.org/",
+      "error": "Remote end closed connection without response; curl--http1.1 exit 56"
+    },
+    {
+      "id": "reg_a3bac84b",
+      "name": "Medical Radiation Practice Board of Australia (AHPRA)",
+      "url": "https://www.medicalradiationpracticeboard.gov.au/",
+      "error": "page is empty even in a browser (probably blocked)"
+    },
+    {
+      "id": "reg_df307455",
+      "name": "Dental Board of Australia (AHPRA)",
+      "url": "https://www.dentalboard.gov.au/",
+      "error": "page is empty even in a browser (probably blocked)"
     }
   ],
-  "newChangesDetected": 38,
-  "checksSucceeded": 5,
-  "checksFailed": 10
+  "newChangesDetected": 50,
+  "checksSucceeded": 34,
+  "checksFailed": 12
 }
