@@ -1,12 +1,12 @@
 {
   "nz_visas": {
-    "hash": "8cf3201ffc6eee0928d976d276bfa1054199e0560e952ca1ffe99cb508af44cb",
-    "checkedAt": "2026-12-07T01:48:10Z",
+    "hash": "5a54e9786be3a1dbbaa5fabdfe3573aad5a3937805b0db66b45ea1b072c7f072",
+    "checkedAt": "2026-12-08T06:42:22Z",
     "fails": 0
   },
   "nz_aeWV": {
-    "hash": "5b5db30cabf7c8bfdcac3520746627861ccc4d7021db53d6e445a37306c86aee",
-    "checkedAt": "2026-12-07T01:48:10Z",
+    "hash": "b213a43c1ba54634c454414062d7655e7f1d76327b6a01a5d3b1b1ad6dd90edb",
+    "checkedAt": "2026-12-08T06:42:22Z",
     "fails": 0
   },
   "nz_smctech": {
@@ -16,17 +16,17 @@
   },
   "nzqa": {
     "hash": "03eab79d7fe3747c7dc86ffd84b069697ea41324bc1770fb8a89a3e77cc24272",
-    "checkedAt": "2026-12-07T01:48:10Z",
+    "checkedAt": "2026-12-08T06:42:22Z",
     "fails": 0
   },
   "au_visas": {
     "hash": "bbd3584ad78e614e8a7203f9b9a9b3b3033e34c2d4802405920780d31b5f1fd3",
-    "checkedAt": "2026-12-07T01:48:10Z",
+    "checkedAt": "2026-12-08T06:42:22Z",
     "fails": 0
   },
   "au_fees": {
-    "hash": "3bb88d30d4d263d97d7c3ca9e2fe1cbc34b89f4dabda9e625134f04cfd6dd7a5",
-    "checkedAt": "2026-12-07T01:48:10Z",
+    "hash": "2f8761ac26275e25a25eacf834b3194c794fa4852fc621aa1a8f7e9424a3cc85",
+    "checkedAt": "2026-12-08T06:42:22Z",
     "fails": 0
   },
   "reg_ac9fccbc": {

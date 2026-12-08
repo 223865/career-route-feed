@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T01:48:10Z",
+  "generatedAt": "2026-12-08T06:42:22Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,7 +10,7 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "changed",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
@@ -20,7 +20,7 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "changed",
       "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
     },
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,8 +90,8 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-07T01:48:10Z",
-      "status": "ok",
+      "checkedAt": "2026-12-08T06:42:22Z",
+      "status": "changed",
       "title": "Visa pricing estimator"
     },
     {
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-07T01:48:10Z",
+      "checkedAt": "2026-12-08T06:42:22Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,8 +123,8 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-07T01:48:10Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-08T06:42:22Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -325,8 +325,8 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-07T01:48:10Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-08T06:42:22Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -403,8 +403,8 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-07T01:48:10Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-08T06:42:22Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -481,8 +481,8 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-07T01:48:10Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-08T06:42:22Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -598,72 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-07T01:48:10Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-08T06:42:22Z",
+      "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "Genuine intentions to visit or work in New Zealand Documents you need When you apply When you apply, you will need to provide: a signed copy of a New Zealand job offer copy of the employment agreement and job description",
-        "Supplementary Form for Hong Kong and Macau visitors, workers and students (INZ 1220) 補充表 - 適用於香港及澳門居民的 訪問、學生及工作申請 (pdf, 240 KB) Citizens of Kuwait You should supply confirmation of your Citizenship certificate.",
-        "The screenshot you provide must include the QR code, and must be dated within 1 week (7 calendar days) of your application submission."
-      ],
-      "removed": [
-        "Genuine intentions to visit or work in New Zealand Documents you need When you apply When you apply, you will need to provide: a signed copy of a New Zealand job offer copy of the employment agreement and job description",
-        "Supplementary Form for Hong Kong and Macau visitors, workers and students (INZ 1220) 補充表 - 適用於香港及澳門居民的 訪問、學生及工作申請 (pdf, 240 KB) Citizens of Kuwait You should supply Confirmation of your Citizenship certificate.",
-        "The screenshot you provide must include the QR code, and must be dated within one week (7 calendar days) of your application submission."
-      ],
-      "id": "nz_aeWV",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — Accredited Employer Work Visa",
-      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
-      "detectedAt": "2026-11-23T20:48:20Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Planned upgrade Issued: Monday 16 Nov 2026, 04:00 pm NZDT From 05:00 to 07:30 Thursday 19 November (NZDT), you cannot access some v",
-        "Wait for 30 minutes and try again.",
-        "Check the applications affected by this upgrade: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "id": "nz_smctech",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — Skilled Migrant Category trades and technician pathway",
-      "url": "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/skilled-residence-pathways-in-new-zealand/skilled-migrant-category-pathway-to-residence/",
-      "detectedAt": "2026-11-23T20:48:20Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Plumbers, Gasfitters and Drainlayers Board Apply for Registration Manage your Licence Advice for Consumers Complaints and Disciplinary Processes Resources Self-contained vehicles About the Board login Trade Login transla",
-        "arrow_forward Search the Register Find out about self-certification and what it could mean for your business."
-      ],
-      "removed": [
-        "Plumbers, Gasfitters and Drainlayers Board Apply for Registration Manage your Licence Advice for Consumers Complaints and Disciplinary Processes Resources Self-contained vehicles About the Board login Trade Login transla",
-        "For anything urgent please contact us on 0800 743 262.",
-        "arrow_forward Search the Register Due to the current Microsoft outage, we cannot access Outlook emails."
-      ],
-      "id": "reg_924f99eb",
-      "country": "New Zealand",
-      "title": "Plumbers, Gasfitters and Drainlayers Board",
-      "url": "https://www.pgdb.co.nz/",
-      "detectedAt": "2026-11-23T20:48:20Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "plumber"
-      ]
-    },
     {
       "kind": "change",
       "added": [
@@ -1667,9 +1607,99 @@
       "careers": [
         "dentist"
       ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
+      ],
+      "removed": [
+        "See the list of applications affected: Planned upgrades for 2026 Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are currently unavailable.",
+        "We are working to resolve the issue and expect to update on Monday 7 December.",
+        "We apologise for the inconvenience."
+      ],
+      "id": "nz_visas",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — visa and residence information",
+      "url": "https://www.immigration.govt.nz/",
+      "detectedAt": "2026-12-08T06:42:22Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
+        "If we approve your application, we will give you an eVisa and send you a copy.",
+        "Using eVisas and visa labels Check the 'While you are in New Zealand' section to find out what you can and cannot do when you come to New Zealand.",
+        "How to pay and submit We cannot display any process or costs info"
+      ],
+      "removed": [
+        "See the list of applications affected: Planned upgrades for 2026 Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are currently unavailable.",
+        "We are working to resolve the issue and expect to update on Monday 7 December.",
+        "We apologise for the inconvenience."
+      ],
+      "id": "nz_aeWV",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Accredited Employer Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "detectedAt": "2026-12-08T06:42:22Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "* Please select your country of passport * What date will you be lodging your application?",
+        "Yes No You must be in Australia when you apply for this visa.",
+        "Family members who apply with you must also be in Australia.",
+        "Does the primary applicant hold a visa listed in Table 2 previous visas applied for in Australia , which they applied for while the applicant was in Australia?"
+      ],
+      "removed": [
+        "* Please select your country of passport?",
+        "* What date will you be lodging your application?",
+        "Yes No Does the primary applicant hold a visa listed in Table 2 previous visas applied for in Australia , which they applied for while the applicant was in Australia?"
+      ],
+      "id": "au_fees",
+      "country": "Australia",
+      "title": "Department of Home Affairs — visa pricing estimator",
+      "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
+      "detectedAt": "2026-12-08T06:42:22Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
   ],
   "failures": [
+    {
+      "id": "reg_ac9fccbc",
+      "name": "Red Seal Program",
+      "url": "https://www.red-seal.ca/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_40c560bc",
+      "name": "Medical Council of Canada",
+      "url": "https://mcc.ca/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_3289f93f",
+      "name": "Pharmacy Board of Australia (AHPRA)",
+      "url": "https://www.pharmacyboard.gov.au/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_6f9b0736",
+      "name": "Canadian Society for Medical Laboratory Science (CSMLS)",
+      "url": "https://www.csmls.org/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_df307455",
+      "name": "Dental Board of Australia (AHPRA)",
+      "url": "https://www.dentalboard.gov.au/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
     {
       "id": "ca_language",
       "name": "IRCC — Express Entry approved language tests",
@@ -1693,57 +1723,9 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
-    },
-    {
-      "id": "reg_ac9fccbc",
-      "name": "Red Seal Program",
-      "url": "https://www.red-seal.ca/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_c4649de9",
-      "name": "Nursing and Midwifery Board of Australia (AHPRA)",
-      "url": "https://www.nursingmidwiferyboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_40c560bc",
-      "name": "Medical Council of Canada",
-      "url": "https://mcc.ca/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_522c92c0",
-      "name": "Medical Board of Australia (AHPRA)",
-      "url": "https://www.medicalboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_3289f93f",
-      "name": "Pharmacy Board of Australia (AHPRA)",
-      "url": "https://www.pharmacyboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_6f9b0736",
-      "name": "Canadian Society for Medical Laboratory Science (CSMLS)",
-      "url": "https://www.csmls.org/",
-      "error": "Remote end closed connection without response; curl--http1.1 exit 56"
-    },
-    {
-      "id": "reg_a3bac84b",
-      "name": "Medical Radiation Practice Board of Australia (AHPRA)",
-      "url": "https://www.medicalradiationpracticeboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_df307455",
-      "name": "Dental Board of Australia (AHPRA)",
-      "url": "https://www.dentalboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
     }
   ],
-  "newChangesDetected": 50,
-  "checksSucceeded": 34,
-  "checksFailed": 12
+  "newChangesDetected": 40,
+  "checksSucceeded": 5,
+  "checksFailed": 9
 }
