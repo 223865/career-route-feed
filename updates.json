@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:46:58Z",
+  "generatedAt": "2026-12-11T10:02:53Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,8 +10,8 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
-      "status": "changed",
+      "checkedAt": "2026-12-11T10:02:53Z",
+      "status": "ok",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
     {
@@ -20,7 +20,7 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "changed",
       "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
     },
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,7 +123,7 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -325,7 +325,7 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -403,7 +403,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -481,7 +481,7 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     },
@@ -598,36 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-10T08:46:58Z",
+      "checkedAt": "2026-12-11T10:02:53Z",
       "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "CONTINUE Learn more AMC Test Centre AMC account - sign in/sign up Home About About the AMC Purpose and Values AMC Directors and Ltd Members Governance Acronyms and Glossary of Terms Privacy Policy Contact Annual reports ",
-        "Resources for international medical graduates Frequently asked questions (FAQs) Research & Policy Strategic Projects Publications Strategic Plan Annual reports Good Medical Practice: Professionalism, Ethics and Law(5th e",
-        "Learn more Explore the assessment pathways for international medical graduates Learn how to achieve recognition of your skills and qualifications to begin your journey of practising medicine in Australia IMG eligible pat",
-        "Read more Suspension of MCQ exam services MCQ candidates who are residents of Iran Pearson are unable to schedule or deliver the AMC MCQ exam for candidates who are residents of Iran at this time unless they can provide "
-      ],
-      "removed": [
-        "CONTINUE Learn more AMC Test Centre AMC account - sign in/sign up Home About About the AMC Purpose and Values AMC Directors and Ltd Members Governance Acronyms and Glossary of Terms Privacy Policy Contact Annual reports ",
-        "Resources for international medical graduates Frequently asked questions (FAQs) Research & Policy Strategic Projects Publications Strategic Plan Annual reports Good Medical Practice: Professionalism, Ethics and Law(5th e",
-        "Learn more Explore the assessment pathways for international medical graduates Learn how to achieve recognition of your skills and qualifications to begin your journey of practising medicine in Australia IMG eligible pat"
-      ],
-      "id": "reg_364c705d",
-      "country": "Australia",
-      "title": "Australian Medical Council (AMC)",
-      "url": "https://www.amc.org.au/",
-      "detectedAt": "2026-11-23T20:48:20Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "doctor"
-      ]
-    },
     {
       "kind": "change",
       "added": [
@@ -1653,6 +1629,24 @@
       "title": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "detectedAt": "2026-12-10T08:46:58Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Apply online Length of stay Up to 5 years based on the job offered Cost From NZD $1540 Processing time 80% within 5.5 weeks Residence option Can lead to a resident visa Yes To apply you must: have an offer of full-time w",
+        "When you get your visa Your visa is valid from: the date you enter New Zealand, if you are outside New Zealand, or the date you get your visa, if you are already in New Zealand"
+      ],
+      "removed": [
+        "Apply online Length of stay Up to 5 years based on the job offered Cost From NZD $1540 Processing time 80% within 5 weeks Residence option Can lead to a resident visa Yes To apply you must: have an offer of full-time wor",
+        "When you get your visa Your visa is valid from: the date you enter New Zealand, if you are outside New Zealand, or the date you get your visa, if you are already in New Zealand."
+      ],
+      "id": "nz_aeWV",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Accredited Employer Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "detectedAt": "2026-12-11T10:02:53Z",
       "status": "needs_human_review",
       "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
