@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T08:57:13Z",
+  "generatedAt": "2026-12-15T14:56:57Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,7 +10,7 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "changed",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
@@ -20,9 +20,9 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
-      "status": "ok",
-      "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
+      "checkedAt": "2026-12-15T14:56:57Z",
+      "status": "changed",
+      "title": "Accredited Employer Work Visa » Immigration New Zealand"
     },
     {
       "id": "nz_smctech",
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-14T08:57:13Z",
+      "checkedAt": "2026-12-15T14:56:57Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,8 +123,8 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-14T08:57:13Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-15T14:56:57Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -325,8 +325,8 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-14T08:57:13Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-15T14:56:57Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -403,8 +403,8 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-14T08:57:13Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-15T14:56:57Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -481,8 +481,8 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-14T08:57:13Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-15T14:56:57Z",
+      "status": "manual_check",
       "title": ""
     },
     {
@@ -598,60 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-14T08:57:13Z",
-      "status": "check_failed",
+      "checkedAt": "2026-12-15T14:56:57Z",
+      "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "Kia ora and welcome to all the new graduates!",
-        "Search News View all News release November newsletter (2026) 27 November 2026 News release Consultation: MSC Naming Policy (Nov 2026) 25 November 2026 The Council is seeking feedback from practitioners, stakeholders, and",
-        "The Naming Policy explains when the Council may publish the name of a practitioner who has been involved in an investigation or disciplinary matter.",
-        "News release Feedback on medical laboratory science scope of practice review 11 November 2026 Earlier this year the Council asked practitioners, stakeholders and members of the public to share their views of the Medical "
-      ],
-      "removed": [
-        "Share your feedback on proposed 2027/28 AT and MLS practitioner fees.",
-        "Read the proposal in News or on the Consultations page, then have your say.",
-        "Search News View all News release Feedback on medical laboratory science scope of practice review 11 November 2026 Earlier this year the Council asked practitioners, stakeholders and members of the public to share their "
-      ],
-      "id": "reg_62312892",
-      "country": "New Zealand",
-      "title": "Medical Sciences Council of New Zealand",
-      "url": "https://www.mscouncil.org.nz/",
-      "detectedAt": "2026-11-30T01:52:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "mls"
-      ]
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Kia ora and welcome to all the new graduates!",
-        "Search News View all News release November newsletter (2026) 27 November 2026 News release Consultation outcome: MRTB scope of practice review 26 November 2026 Thank you to everyone who took part in the consultation on t",
-        "The consultation closed in January 2026, and the Board considered all feedback received.",
-        "News release Consultation: MRTB Naming Policy (Nov 2026) 25 November 2026 The Board is seeking feedback from practitioners, stakeholders, and the public on a proposed new Naming Policy."
-      ],
-      "removed": [
-        "Search News View all News release Consultation: proposed changes to medical radiation technology fees 2027/28 27 October 2026 The Board is consulting on a proposal to increase medical radiation technology fees for the 20",
-        "News release Board decisions following scope of practice consultation 18 September 2026 Thank you to everyone who took the time to share their views throughout the consultation processes.",
-        "Between December 2025 and February 2026, the Board consulted on proposed changes to the scopes of practice and qualifications for medical imaging and radiation therapy practitioners."
-      ],
-      "id": "reg_6f38ed42",
-      "country": "New Zealand",
-      "title": "Medical Radiation Technologists Board",
-      "url": "https://www.mrtboard.org.nz/",
-      "detectedAt": "2026-11-30T01:52:02Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting.",
-      "careers": [
-        "radiographer"
-      ]
-    },
     {
       "kind": "change",
       "added": [
@@ -1652,9 +1604,81 @@
       "careers": [
         "dentist"
       ]
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Study Ako Work Mahi Live Ora About us Welcome Nau mai, haere mai Immigration New Ze",
+        "Announcement Visit 14 Dec 2026 Change to crew visa applications next month From 18 January 2027, all crew visa applications must be made online or on paper.",
+        "Announcement Immigration rules and processes 9 Dec 2026 Broken promises and unpaid wages: Auckland operator sentenced to 9 months' home detention for exploiting migrant workers What was meant to be a fresh start in New Z",
+        "Transit Visa If you are passing through Auckland International Airport you must have a Transit Visa unless you already have a valid visa, are from a visa waiver country or transit visa waiver country, or are trave… Find "
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
+        "Find out whether you need a visa or a New Zealand Electronic Travel Authority (NZeTA), and what you must do before travelling here, and on arrival.",
+        "What you need to visit New Zealand Checking or changing the conditions of your visitor visa or NZeTA Visiting on business Transiting through New Zealand Crew travelling to New Zealand Study Ako Study Ako Find out about v"
+      ],
+      "id": "nz_visas",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — visa and residence information",
+      "url": "https://www.immigration.govt.nz/",
+      "detectedAt": "2026-12-15T14:56:57Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Study Ako Work Mahi Live Ora About us Welcome Nau mai, haere mai Home Visas Accredi",
+        "Apply online Length of stay Up to 5 years based on the job offered Cost From NZD $1540 Processing time 80% within 5.5 weeks Residence option Can lead to a resident visa Yes To apply you must: have an offer of full-time w",
+        "This visa links you with the employer who offered you the job token or unique link that enables you to apply for a work visa.",
+        "Protecting yourself from immigration scams On this page How long you can stay Who can apply Documents you need How to apply How to pay and submit When you get your visa When you arrive While you are in New Zealand Stayin"
+      ],
+      "removed": [
+        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
+        "Find out whether you need a visa or a New Zealand Electronic Travel Authority (NZeTA), and what you must do before travelling here, and on arrival.",
+        "What you need to visit New Zealand Checking or changing the conditions of your visitor visa or NZeTA Visiting on business Transiting through New Zealand Crew travelling to New Zealand Study Ako Study Ako Find out about v"
+      ],
+      "id": "nz_aeWV",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Accredited Employer Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "detectedAt": "2026-12-15T14:56:57Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
   ],
   "failures": [
+    {
+      "id": "reg_ac9fccbc",
+      "name": "Red Seal Program",
+      "url": "https://www.red-seal.ca/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_40c560bc",
+      "name": "Medical Council of Canada",
+      "url": "https://mcc.ca/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_3289f93f",
+      "name": "Pharmacy Board of Australia (AHPRA)",
+      "url": "https://www.pharmacyboard.gov.au/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_6f9b0736",
+      "name": "Canadian Society for Medical Laboratory Science (CSMLS)",
+      "url": "https://www.csmls.org/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
+    {
+      "id": "reg_df307455",
+      "name": "Dental Board of Australia (AHPRA)",
+      "url": "https://www.dentalboard.gov.au/",
+      "error": "Could not be checked automatically. Open it and check by hand about once a week."
+    },
     {
       "id": "ca_language",
       "name": "IRCC — Express Entry approved language tests",
@@ -1678,63 +1702,9 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
-    },
-    {
-      "id": "reg_ac9fccbc",
-      "name": "Red Seal Program",
-      "url": "https://www.red-seal.ca/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_c4649de9",
-      "name": "Nursing and Midwifery Board of Australia (AHPRA)",
-      "url": "https://www.nursingmidwiferyboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_40c560bc",
-      "name": "Medical Council of Canada",
-      "url": "https://mcc.ca/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_522c92c0",
-      "name": "Medical Board of Australia (AHPRA)",
-      "url": "https://www.medicalboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_3289f93f",
-      "name": "Pharmacy Board of Australia (AHPRA)",
-      "url": "https://www.pharmacyboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_57322507",
-      "name": "Physiotherapy Board of Australia (AHPRA)",
-      "url": "https://www.physiotherapyboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_6f9b0736",
-      "name": "Canadian Society for Medical Laboratory Science (CSMLS)",
-      "url": "https://www.csmls.org/",
-      "error": "Remote end closed connection without response; curl--http1.1 exit 56"
-    },
-    {
-      "id": "reg_a3bac84b",
-      "name": "Medical Radiation Practice Board of Australia (AHPRA)",
-      "url": "https://www.medicalradiationpracticeboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
-    },
-    {
-      "id": "reg_df307455",
-      "name": "Dental Board of Australia (AHPRA)",
-      "url": "https://www.dentalboard.gov.au/",
-      "error": "page is empty even in a browser (probably blocked)"
     }
   ],
-  "newChangesDetected": 44,
-  "checksSucceeded": 33,
-  "checksFailed": 13
+  "newChangesDetected": 46,
+  "checksSucceeded": 5,
+  "checksFailed": 9
 }
