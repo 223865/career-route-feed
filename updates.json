@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T23:29:12Z",
+  "generatedAt": "2026-12-27T23:36:55Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,8 +10,8 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
-      "status": "ok",
+      "checkedAt": "2026-12-27T23:36:55Z",
+      "status": "changed",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
     {
@@ -20,8 +20,8 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
-      "status": "ok",
+      "checkedAt": "2026-12-27T23:36:55Z",
+      "status": "changed",
       "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
     },
     {
@@ -40,7 +40,7 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "ok",
       "title": "Getting overseas qualifications recognised by NZQA - NZQA"
     },
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,7 +123,7 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -325,7 +325,7 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -403,7 +403,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -481,7 +481,7 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     },
@@ -598,51 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-26T23:29:12Z",
+      "checkedAt": "2026-12-27T23:36:55Z",
       "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are curr",
-        "We are working to resolve the issue and apologise for the inconvenience.",
-        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-12-02T15:59:59Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
-    {
-      "kind": "change",
-      "added": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Working holiday visas unavailable Issued: Wednesday 02 Dec 2026, 12:00 pm NZDT Working holiday visa applications and forms are curr",
-        "We are working to resolve the issue and apologise for the inconvenience.",
-        "Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
-        "Enter your details so we c"
-      ],
-      "removed": [
-        "Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.",
-        "Enter your details so we can show information that is relevant to you.",
-        "When you get your visa Your visa is valid from: the date you enter New Zealand, if you are outside New Zealand, or the date you get your visa, if you are already in New Zealand."
-      ],
-      "id": "nz_aeWV",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — Accredited Employer Work Visa",
-      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
-      "detectedAt": "2026-12-02T15:59:59Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
     {
       "kind": "change",
       "added": [
@@ -1641,6 +1602,34 @@
       "detectedAt": "2026-12-17T23:27:58Z",
       "status": "needs_human_review",
       "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Visa lookup Search for a visa Find and compare visas Visit Work Study Live All visas Popular information Contact us Residence Checking your application Applying for a visa Documents and proof Hīkina Whakatutuki New Zeala"
+      ],
+      "removed": [
+        "Visa lookup Search for a visa Find and compare visas Visit Work Study Live All visas Popular information Contact us Residence Checking your application Applying for a visa Documents and proof Hīkina Whakatutuki New Zeala"
+      ],
+      "id": "nz_visas",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — visa and residence information",
+      "url": "https://www.immigration.govt.nz/",
+      "detectedAt": "2026-12-27T23:36:55Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [],
+      "removed": [],
+      "id": "nz_aeWV",
+      "country": "New Zealand",
+      "title": "Immigration New Zealand — Accredited Employer Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "detectedAt": "2026-12-27T23:36:55Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
   ],
   "failures": [
@@ -1699,7 +1688,7 @@
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
     }
   ],
-  "newChangesDetected": 23,
+  "newChangesDetected": 25,
   "checksSucceeded": 5,
   "checksFailed": 9
 }
