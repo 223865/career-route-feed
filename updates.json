@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:56:39Z",
+  "generatedAt": "2027-01-01T01:18:11Z",
   "monitoringMode": "scheduled",
   "importantDisclaimer": "Scheduled checks detect page-text changes only. A detected change is not a verified policy change; always confirm requirements and fees on the linked official source.",
   "sources": [
@@ -10,7 +10,7 @@
       "name": "Immigration New Zealand — visa and residence information",
       "url": "https://www.immigration.govt.nz/",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "ok",
       "title": "Immigration New Zealand :: Immigration New Zealand"
     },
@@ -20,7 +20,7 @@
       "name": "Immigration New Zealand — Accredited Employer Work Visa",
       "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "ok",
       "title": "Accredited Employer Work Visa » Immigration New ZealandAccredited Employer Work Visa :: Immigration New Zealand"
     },
@@ -40,9 +40,9 @@
       "name": "NZQA — Recognise overseas qualifications",
       "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
-      "status": "ok",
-      "title": "Getting overseas qualifications recognised by NZQA - NZQA"
+      "checkedAt": "2027-01-01T01:18:11Z",
+      "status": "changed",
+      "title": "International - NZQA"
     },
     {
       "id": "ca_language",
@@ -50,7 +50,7 @@
       "name": "IRCC — Express Entry approved language tests",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -60,7 +60,7 @@
       "name": "IRCC — Federal Skilled Trades Program",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -70,7 +70,7 @@
       "name": "IRCC — Fees for economic immigration applications",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/application/fees.html",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -80,7 +80,7 @@
       "name": "Department of Home Affairs — visa listing",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "ok",
       "title": "Visa list"
     },
@@ -90,7 +90,7 @@
       "name": "Department of Home Affairs — visa pricing estimator",
       "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
       "priority": "critical",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "ok",
       "title": "Visa pricing estimator"
     },
@@ -100,7 +100,7 @@
       "name": "Trades Recognition Australia",
       "url": "https://www.tradesrecognitionaustralia.gov.au/",
       "priority": "weekly",
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -123,7 +123,7 @@
         "welder",
         "fitter"
       ],
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -325,7 +325,7 @@
       "careers": [
         "doctor"
       ],
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -403,7 +403,7 @@
       "careers": [
         "pharmacist"
       ],
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -481,7 +481,7 @@
       "careers": [
         "mls"
       ],
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     },
@@ -598,32 +598,12 @@
       "careers": [
         "dentist"
       ],
-      "checkedAt": "2026-12-31T00:56:39Z",
+      "checkedAt": "2027-01-01T01:18:11Z",
       "status": "manual_check",
       "title": ""
     }
   ],
   "events": [
-    {
-      "kind": "change",
-      "added": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
-        "27 Nov 2026 Electronic monitoring available for some immigration cases Immigration Compliance can now apply to use electronic monitoring instead of detention in some cases, including when a person is unlawfully in New Ze",
-        "27 Nov 2026 Two ways of showing your commitment for Permanent Resident Visa to be suspended from 30 May 2027 The Minister of Immigration is providing 6 months' notice that 2 older investment and business ways of showing "
-      ],
-      "removed": [
-        "Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a",
-        "27 Nov 2026 Two ways of showing your commitment for Permanent Resident Visa to be suspended from 30 May 2027 The Minister of Immigration is providing 6 months' notice that 2 older investment and business ways of showing ",
-        "All announcements Top visas Visitor Visa People travelling on a passport from some countries must apply for a Visitor Visa to visit New Zealand."
-      ],
-      "id": "nz_visas",
-      "country": "New Zealand",
-      "title": "Immigration New Zealand — visa and residence information",
-      "url": "https://www.immigration.govt.nz/",
-      "detectedAt": "2026-12-03T20:29:48Z",
-      "status": "needs_human_review",
-      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
-    },
     {
       "kind": "change",
       "added": [
@@ -1630,6 +1610,27 @@
       "detectedAt": "2026-12-27T23:36:55Z",
       "status": "needs_human_review",
       "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
+    },
+    {
+      "kind": "change",
+      "added": [
+        "Skip to main content Contact us About us Search Search Search Login Menu Close Search Search Home International Tuawhenua International NZQA is New Zealand's designated National Education Information Centre and qualifica",
+        "We work with individuals, education providers, employers, other agencies and other countries to help improve recognition of New Zealand qualifications overseas, and of international qualifications in New Zealand Taking N",
+        "Studying New Zealand qualifications An overview of what to expect if you are thinking about studying in New Zealand, or studying with a New Zealand provider overseas.",
+        "International Qualification Assessment (IQA) Find out how to apply for a qualification assessment to compare your overseas qualification to New Zealand qualifications Apply for an Overseas Study Assessment (OSA) New Zeal"
+      ],
+      "removed": [
+        "Skip to main content Contact us About us Search Search Search Login Menu Close Search Search Home International Getting overseas qualifications...",
+        "Getting overseas qualifications recognised by NZQA Find out how and when to have an overseas qualification evaluated by NZQA for use in New Zealand.",
+        "Make sure you have all the required documents before applying Only apply for an International Qualification Assessment (IQA) when you have all the required documents."
+      ],
+      "id": "nzqa",
+      "country": "New Zealand",
+      "title": "NZQA — Recognise overseas qualifications",
+      "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/",
+      "detectedAt": "2027-01-01T01:18:11Z",
+      "status": "needs_human_review",
+      "message": "Page text changed since the last check. This may be minor (dates, wording). Open the source and confirm before acting."
     }
   ],
   "failures": [
@@ -1688,7 +1689,7 @@
       "error": "Blocks automatic checks. Open it and check by hand about once a week."
     }
   ],
-  "newChangesDetected": 4,
+  "newChangesDetected": 3,
   "checksSucceeded": 5,
   "checksFailed": 9
 }
